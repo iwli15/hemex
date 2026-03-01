@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>محمد | HEMEX</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f0f;
+  --card:#1a1a1a;
+  --gold:#d4af37;
+  --gold-light:#f5d76e;
+  --gold-strong:#ffd700;
+  --text:#f5f5f5;
+  --muted:#bdbdbd;
+}
+.uae-card img{
+  width: 100%;        /* عرض كامل للبطاقة */
+  height: 250px;      /* ارتفاع ثابت لجميع الصور */
+  object-fit: cover;  /* يقص الصورة ويملأ الصندوق دون تشويه */
+  border-radius: 15px;
+  transition: 0.6s;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--text);line-height:1.8;}
+.container{max-width:1200px;margin:auto;padding:0 20px;}
+
+/* ===== HERO ===== */
+.hero{display:flex;align-items:center;justify-content:space-between;gap:50px;padding:120px 0;flex-wrap:wrap;}
+.hero-text{flex:1;text-align:right;}
+.hero-text h1{font-size:4rem;font-weight:900;color:var(--gold);margin-bottom:20px;}
+.hero-text p{font-size:1.4rem;color:var(--muted);margin-bottom:25px;}
+.badge{display:inline-block;padding:10px 25px;background:linear-gradient(90deg,var(--gold),var(--gold-light));color:black;font-weight:bold;border-radius:40px;margin-bottom:20px;}
+.hero-img{flex:1;text-align:center;}
+.hero-img img{width:100%;max-width:520px;border-radius:30px;box-shadow:0 25px 70px rgba(212,175,55,.4);transition:.6s;}
+.hero-img img:hover{transform:scale(1.05);}
+
+/* ===== STATS ===== */
+.stats{display:flex;gap:40px;margin-top:30px;flex-wrap:wrap;}
+.stat h2{color:var(--gold);font-size:2.3rem;margin-bottom:5px;}
+.stat p{color:var(--text);font-size:1.1rem;}
+
+/* ===== SECTIONS ===== */
+section{padding:80px 0;border-top:1px solid #222;}
+h2{font-size:2.4rem;color:var(--gold-strong);margin-bottom:45px;position:relative;display:inline-block;}
+h2::after{content:"";position:absolute;bottom:-10px;right:0;width:60%;height:3px;background:linear-gradient(90deg,var(--gold),transparent);}
+
+/* ===== CARDS ===== */
+.cards,.works-grid,.uae-cards,.achievements-grid{display:grid;gap:25px;}
+.cards{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.works-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.uae-cards{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));margin-top:40px;}
+.achievements-grid{grid-template-columns:repeat(auto-fit,minmax(280px,1fr));justify-items:center;}
+
+.card,.work-card,.uae-card,.achievement{background:linear-gradient(145deg,#1c1c1c,#101010);padding:30px;border-radius:25px;border:1px solid #2a2a2a;transition:.5s;overflow:hidden;position:relative;text-align:right;}
+.card:hover,.work-card:hover,.uae-card:hover,.achievement:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 0 40px rgba(212,175,55,.35);border-color:var(--gold);}
+.card h3,.work-card h3,.uae-card h3,.achievement h3{color:var(--gold-light);font-size:1.8rem;margin-bottom:15px;}
+.card p,.work-card p,.uae-content p,.achievement p{color:var(--muted);margin-bottom:15px;font-size:1.05rem;}
+.card ul{list-style:none;padding:0;margin-bottom:15px;}
+.card ul li{margin-bottom:10px;color:var(--text);font-size:1.1rem;}
+
+/* ===== BUTTONS ===== */
+.gold-btn,.main-btn,.uae-btn,.btn-achievement{display:inline-block;padding:12px 35px;border-radius:50px;background:linear-gradient(90deg,var(--gold),var(--gold-light));color:black;font-weight:bold;text-decoration:none;transition:.4s;}
+.gold-btn:hover,.main-btn:hover,.uae-btn:hover,.btn-achievement:hover{transform:scale(1.08);box-shadow:0 0 25px rgba(212,175,55,.6);}
+
+/* ===== PERSONAL GRID ===== */
+.personal-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:15px;margin:25px 0;}
+.info-box{background:#111;padding:15px;border-radius:12px;text-align:center;border:1px solid rgba(212,175,55,0.2);transition:0.3s;}
+.info-box span{font-size:22px;display:block;margin-bottom:8px;}
+.info-box p{font-size:14px;color:#ccc;margin:0;}
+.info-box strong{color:#d4af37;font-size:15px;}
+.info-box:hover{transform:translateY(-5px);border-color:#d4af37;}
+
+/* ===== UAE CARDS ===== */
+.uae-card img{width:100%;height:250px;object-fit:cover;filter:grayscale(100%);transition:0.6s;}
+.uae-card:hover img{filter:grayscale(0%);transform:scale(1.1);}
+.uae-badge{position:absolute;top:15px;left:15px;background:linear-gradient(90deg,#ffd700,#f5d76e);color:#000;padding:8px 18px;font-weight:bold;border-radius:30px;font-size:14px;box-shadow:0 0 15px rgba(255,215,0,0.6);}
+.uae-content{padding:25px;text-align:right;}
+.uae-content h3{color:#ffd700;font-size:1.5rem;margin-bottom:15px;}
+.uae-content p{color:#bdbdbd;margin-bottom:20px;line-height:1.8;}
+
+/* ===== ACHIEVEMENTS ===== */
+.achievement{background: rgba(15,15,15,0.6);border-radius:20px;padding:30px;text-align:center;transition: transform 0.5s, box-shadow 0.5s;flex:1 1 280px;max-width:350px;box-shadow:0 10px 25px rgba(0,0,0,0.5);}
+.achievement i{font-size:50px;color:#ffd700;transition: transform 0.5s;}
+.achievement:hover i{transform: rotate(15deg) scale(1.2);}
+
+/* ===== SOCIAL ICONS ===== */
+.social-icons .social-link{display:flex;align-items:center;justify-content:center;width:60px;height:60px;border:2px solid #ffd700;border-radius:50%;color:#ffd700;font-size:1.5rem;text-decoration:none;transition: all 0.4s;}
+.social-icons .social-link:hover{background:#ffd700;color:#0f0f0f;transform: scale(1.15);box-shadow:0 0 15px rgba(255,215,0,0.5);}
+
+/* ===== FOOTER ===== */
+footer{text-align:center;padding:40px 0;color:var(--muted);border-top:1px solid #222;margin-top:50px;font-size:0.9rem;}
+
+@media(max-width:900px){.hero{flex-direction:column;text-align:center;}.hero-text h1{font-size:3rem;}}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="hero">
+    <div class="hero-text">
+      <h1>HEMEX | محمد</h1>
+      <p>صانع محتوى رياضي وترفيهي لأكثر من 14 مليون متابع… حيث الأخبار تسبق الأحداث والشغف لا يتوقف!</p>
+      <span class="badge">أفضل منشئ محتوى رياضي 2023 🥇</span>
+      <div class="stats">
+        <div class="stat"><h2 id="insta">0M</h2><p>إنستقرام</p></div>
+        <div class="stat"><h2 id="tiktok">0M</h2><p>تيك توك</p></div>
+        <div class="stat"><h2 id="youtube">0M</h2><p>يوتيوب</p></div>
+      </div>
+    </div>
+    <div class="hero-img"><img src="11.png" alt="محمد"></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section>
+  <div class="container">
+    <h2>مين أنا؟</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>محمد | صانع محتوى رياضي عالمي</h3>
+        <p class="intro">أنا محمد، صانع محتوى على مواقع التواصل الاجتماعي. أقدم محتوى رياضي وترفيهي ولدي أكثر من 14 مليون متابع.</p>
+        <ul class="highlights">
+          <li>🎯 +15 مليون متابع</li>
+          <li>🏆 أفضل صانع محتوى رياضي 2023 – 2024</li>
+          <li>🌍 حضور رقمي عبر 5 منصات</li>
+        </ul>
+        <div class="personal-grid">
+          <div class="info-box"><span>⭐</span><p>الاسم<br><strong>محمد الظرافي</strong></p></div>
+          <div class="info-box"><span>📍</span><p>الموقع<br><strong>السعودية</strong></p></div>
+          <div class="info-box"><span>🎥</span><p>عدد المتابعين<br><strong>5 ملايين</strong></p></div>
+          <div class="info-box"><span>📩</span><p>للتواصل<br><strong>info@hemex.me</strong></p></div>
+        </div>
+        <a href="oldwork.html" class="gold-btn">اكتشف أعمالي</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORKS -->
+<section>
+<div class="container">
+<h2>أعمالي وروابطها</h2>
+<div class="works-grid">
+<div class="work-card">
+<h3>أعمال مشهورة</h3>
+<p>أبرز المشاريع التي حققت انتشار واسع على منصات التواصل.</p>
+<a href="Famousworks.html" class="gold-btn">عرض الأعمال</a>
+</div>
+<div class="work-card">
+<h3>روابط الأخبار في الصحف</h3>
+<p>تغطية إعلامية لأهم أحداث مسيرتي.</p>
+<a href="news.html" class="gold-btn">قراءة الأخبار</a>
+</div>
+<div class="work-card">
+<h3>لقاءات تلفزيونية</h3>
+<p>مشاركتي في البرامج التلفزيونية المحلية والدولية.</p>
+<a href="tvworks.html" class="gold-btn">مشاهدة اللقاءات</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section style="background:#0f0f0f;">
+<div class="container">
+<h2 style="text-align:center;color:#ffd700;">الشهادات والعضويات</h2>
+<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr));">
+<div class="card" style="height:350px;"><img src="لقطة شاشة 2026-03-02 021246.png" alt="شهادة" style="width:100%;height:100%;object-fit:cover;"></div>
+<div class="card" style="height:350px;"><img src="02.png" alt="عضوية" style="width:100%;height:100%;object-fit:cover;"></div>
+</div>
+</div>
+</section>
+
+<!-- UAE -->
+<section>
+<div class="container">
+<h2>أهم النجاحات في الإمارات 🇦🇪</h2>
+<div class="uae-cards">
+<div class="uae-card">
+  <img src="20230.jpeg" alt="">
+<div class="uae-badge">2023</div>
+<div class="uae-content">
+<h3>أفضل صانع محتوى كرة القدم 2023 🏆</h3>
+<p>فوز HEMEX بجائزة أفضل صانع محتوى كرة القدم لعام 2023 عبر منصة تيك توك بعد تحقيق ملايين المشاهدات.</p>
+<a href="https://www.instagram.com/p/C2H-OrCPDzZ/" target="_blank" class="uae-btn">مشاهدة الريل</a>
+</div>
+</div>
+<div class="uae-card">
+  <img src="2024.jpeg" alt="">
+<div class="uae-badge">2024</div>
+<div class="uae-content">
+<h3>أفضل صانع محتوى كرة القدم 2024 🏆</h3>
+<p>تتويج HEMEX بالجائزة للعام الثاني على التوالي، تأكيداً لمكانته كأقوى حساب رياضي في المنطقة.</p>
+<a href="https://www.instagram.com/p/DFNEOggMrQQ/" target="_blank" class="uae-btn">مشاهدة المحتوى</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- GLOBAL ACHIEVEMENTS -->
+<section style="background:linear-gradient(135deg,#0f0f0f,#1a1a1a);">
+<div class="container">
+<h2 style="text-align:center;color:#ffd700;margin-bottom:50px;">إنجازات عالمية</h2>
+<div class="achievements-grid">
+<div class="achievement">
+<i class="fas fa-trophy"></i>
+<p>تغطية نزال العمالقة موسم الرياض</p>
+<a href="https://www.instagram.com/p/C4TFx4IIbPw/?img_index=1&igsh=OWJiNWltMXE2Zmdq" target="_blank" class="btn-achievement">عرض التفاصيل</a>
+</div>
+<div class="achievement">
+<i class="fas fa-star"></i>
+<p>حضور موسم الرياض ضمن فعاليات ترفيهية ورياضية</p>
+<a href="https://www.instagram.com/p/C4MA-FOIQsc/?igsh=MThicmd5ejRwdjRjeQ==" target="_blank" class="btn-achievement">عرض المشاركة</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SOCIAL -->
+<section style="background:#0f0f0f;">
+<div class="container">
+<h2 style="text-align:center;color:#ffd700;margin-bottom:40px;">تابعني على المنصات</h2>
+<div class="social-icons" style="justify-content:center;display:flex;gap:25px;flex-wrap:wrap;">
+<a href="https://www.tiktok.com/@hemex_7" target="_blank" class="social-link"><i class="fab fa-tiktok"></i></a>
+<a href="https://www.instagram.com/hemex_77/" target="_blank" class="social-link"><i class="fab fa-instagram"></i></a>
+<a href="https://www.youtube.com/@hemex" target="_blank" class="social-link"><i class="fab fa-youtube"></i></a>
+<a href="https://www.snapchat.com/@hemex_7" target="_blank" class="social-link"><i class="fab fa-snapchat"></i></a>
+<a href="https://api.whatsapp.com/send/?phone=966505643609&text&type=phone_number&app_absent=0" target="_blank" class="social-link"><i class="fab fa-whatsapp"></i></a>
+<a href="https://x.com/hemex_777" target="_blank" class="social-link"><i class="fab fa-x"></i></a>
+<a href="https://www.facebook.com/hemex77" target="_blank" class="social-link"><i class="fab fa-facebook-f"></i></a>
+</div>
+</div>
+</section>
+
+<footer>
+تصميم وتنفيذ: <a href="https://www.instagram.com/sara.designer44/" target="_blank" style="color:#ffd700;text-decoration:none;">سارة محمد</a>
+</footer>
+
+<script>
+window.addEventListener("load", function() {
+const counters=[
+{ id:'insta', target:2.6 },
+{ id:'tiktok', target:8.6 },
+{ id:'youtube', target:1.53 }
+];
+counters.forEach(c=>{
+const el=document.getElementById(c.id); let count=0; const increment=c.target/120;
+const interval=setInterval(()=>{
+count+=increment;
+if(count>=c.target){count=c.target; clearInterval(interval);}
+el.textContent=count.toFixed(2).replace(/\.00$/,'')+"M";
+},20);
+});
+});
+</script>
+</body>
+</html>

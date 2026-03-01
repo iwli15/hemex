@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أعمال مشهورة | محمد</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0f0f;
+  --card:#1a1a1a;
+  --gold:#d4af37;
+  --gold-light:#f5d76e;
+  --text:#f5f5f5;
+  --muted:#bdbdbd;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Cairo',sans-serif;
+  margin:0;
+  padding:0;
+  line-height:1.8;
+}
+
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:50px 20px;
+}
+
+h1{
+  color:var(--gold);
+  margin-bottom:20px;
+  text-align:center;
+  font-size:2.8rem;
+}
+
+p.description{
+  text-align:center;
+  color:var(--muted);
+  margin-bottom:50px;
+  font-size:1.2rem;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:25px;
+}
+
+.card{
+  background:linear-gradient(145deg,#1c1c1c,#101010);
+  padding:25px;
+  border-radius:25px;
+  border:1px solid #2a2a2a;
+  text-align:right;
+  overflow:hidden;
+  transition:.4s;
+}
+
+.card img{
+  width:100%;
+  height:300px; /* تم تكبير الارتفاع إلى 300px */
+  object-fit:cover; /* تكبير الصورة بحيث تملأ المساحة دون تغيير النسبة */
+  border-radius:15px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  color:var(--gold-light);
+  margin-bottom:10px;
+  font-size:1.7rem;
+}
+
+.card p{
+  color:var(--muted);
+  margin-bottom:20px;
+  font-size:1.1rem;
+}
+
+.card a{
+  display:inline-block;
+  padding:12px 30px;
+  border-radius:50px;
+  background:linear-gradient(90deg,var(--gold),var(--gold-light));
+  color:black;
+  font-weight:bold;
+  text-decoration:none;
+  transition:.4s;
+}
+
+.card a:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 25px rgba(212,175,55,.6);
+}
+
+footer{
+  text-align:center;
+  padding:30px 0;
+  color:var(--muted);
+  margin-top:50px;
+  border-top:1px solid #222;
+}
+
+@media(max-width:900px){
+  .cards{
+    grid-template-columns:1fr;
+  }
+}
+
+.back-btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:12px 30px;
+  border-radius:50px;
+  background:#222;
+  color:var(--gold);
+  text-decoration:none;
+  border:1px solid var(--gold);
+  transition:.3s;
+}
+
+.back-btn:hover{
+  background:var(--gold);
+  color:black;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>أعمال مشهورة لعام 2023-2024</h1>
+  <p class="description">أبرز المشاريع والمنشورات على إنستجرام وتيك توك التي حققت انتشارًا واسعًا.</p>
+
+  <div class="cards">
+    
+    <!-- بطاقة 5 -->
+    <div class="card">
+      <img src="4.jpeg" alt="ريل كرة القدم">
+      <h3>مع المدرب الكبير بيب قوارديولا</h3>
+      <p>فعالية تحت رعاية visa وبنك الامارات دبي الوطني</p>
+    </div>
+    <!-- بطاقة 6 -->
+    <div class="card">
+      <img src="outf.jpeg" alt="ريل كرة القدم">
+      <h3>براند اوت فيت</h3>
+      <p>عقد سنوي مع براند اوت فيت</p>
+      <a href="https://www.tiktok.com/@outfitsa.co?_r=1&_t=ZS-94HLsixSR5Y" target="_blank">عرض المحتوى</a>
+    </div>
+
+  </div>
+  <a href="index.html" class="back-btn">العودة للصفحة الرئيسية</a>
+</div>
+<footer>
+تصميم وتنفيذ: <a href="https://www.instagram.com/sara.designer44/" target="_blank" style="color:#ffd700;text-decoration:none;">سارة محمد</a>
+</footer>
+
+</body>
+</html>
